@@ -3,54 +3,124 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Minha Loja Virtual</title>
+    <title>TechStore | A Maior Loja de Tecnologia</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 <body>
 
     <header>
+        <div class="top-bar">Frete grátis para todo o Brasil em compras acima de R$ 200!</div>
         <nav class="container">
-            <div class="logo">Tech<span>Store</span></div>
-            <ul>
-                <li><a href="#">Início</a></li>
-                <li><a href="#">Produtos</a></li>
-                <li><a href="#">Contato</a></li>
+            <div class="logo">TECH<span>MAX</span></div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#categorias">Categorias</a></li>
+                <li><a href="#produtos">Produtos</a></li>
+                <li><a href="#contato">Contato</a></li>
             </ul>
+            <div class="nav-icons">
+                <i class="fas fa-search"></i>
+                <i class="fas fa-shopping-cart"></i>
+            </div>
         </nav>
     </header>
 
-    <main class="container">
-        <section class="hero">
-            <h1>Ofertas Exclusivas</h1>
-            <p>Os melhores gadgets com os melhores preços do mercado.</p>
-        </section>
+    <section class="hero" id="home">
+        <div class="hero-content container">
+            <h1>Sua Jornada Gamer Começa Aqui</h1>
+            <p>Os melhores setups com descontos de até 40%.</p>
+            <a href="#produtos" class="btn-primary">Ver Ofertas</a>
+        </div>
+    </section>
 
-        <section class="products-grid">
+    <section class="categories container" id="categorias">
+        <div class="section-title">
+            <h2>Compre por Categoria</h2>
+        </div>
+        <div class="category-grid">
+            <div class="cat-card">Informática</div>
+            <div class="cat-card">Áudio</div>
+            <div class="cat-card">Smartphones</div>
+            <div class="cat-card">Acessórios</div>
+        </div>
+    </section>
+
+    <section class="products container" id="produtos">
+        <div class="section-title">
+            <h2>Produtos em Destaque</h2>
+        </div>
+        <div class="product-grid">
             <div class="product-card">
-                <div class="product-image"></div>
-                <h3>Smartphone Pro Max</h3>
-                <p class="price">R$ 4.500,00</p>
-                <button class="buy-btn">Comprar Agora</button>
+                <div class="badge">Oferta</div>
+                <div class="img-placeholder"></div>
+                <h3>Mouse Gamer RGB 16k DPI</h3>
+                <div class="rating">⭐⭐⭐⭐⭐</div>
+                <p class="old-price">R$ 299,00</p>
+                <p class="current-price">R$ 189,90</p>
+                <button class="add-to-cart">Adicionar ao Carrinho</button>
+            </div>
+            
+            <div class="product-card">
+                <div class="img-placeholder"></div>
+                <h3>Teclado Mecânico Switch Blue</h3>
+                <div class="rating">⭐⭐⭐⭐</div>
+                <p class="current-price">R$ 450,00</p>
+                <button class="add-to-cart">Adicionar ao Carrinho</button>
             </div>
 
             <div class="product-card">
-                <div class="product-image"></div>
-                <h3>Fone Bluetooth Noise Cancel</h3>
-                <p class="price">R$ 890,00</p>
-                <button class="buy-btn">Comprar Agora</button>
+                <div class="img-placeholder"></div>
+                <h3>Monitor 144Hz Curvo</h3>
+                <div class="rating">⭐⭐⭐⭐⭐</div>
+                <p class="current-price">R$ 1.250,00</p>
+                <button class="add-to-cart">Adicionar ao Carrinho</button>
             </div>
 
             <div class="product-card">
-                <div class="product-image"></div>
-                <h3>Smartwatch Series Z</h3>
-                <p class="price">R$ 1.200,00</p>
-                <button class="buy-btn">Comprar Agora</button>
+                <div class="img-placeholder"></div>
+                <h3>Headset 7.1 Surround</h3>
+                <div class="rating">⭐⭐⭐⭐</div>
+                <p class="current-price">R$ 320,00</p>
+                <button class="add-to-cart">Adicionar ao Carrinho</button>
             </div>
-        </section>
-    </main>
+        </div>
+    </section>
+
+    <section class="newsletter">
+        <div class="container">
+            <h2>Fique por dentro das novidades</h2>
+            <p>Receba ofertas exclusivas diretamente no seu e-mail.</p>
+            <form>
+                <input type="email" placeholder="Seu melhor e-mail">
+                <button type="submit">Inscrever-se</button>
+            </form>
+        </div>
+    </section>
 
     <footer>
-        <p>&copy; 2024 TechStore - Todos os direitos reservados.</p>
+        <div class="footer-grid container">
+            <div>
+                <h3>TECHMAX</h3>
+                <p>A maior loja de tecnologia do país. Qualidade e confiança desde 2010.</p>
+            </div>
+            <div>
+                <h4>Links Úteis</h4>
+                <ul>
+                    <li>Sobre Nós</li>
+                    <li>Política de Privacidade</li>
+                    <li>Termos de Uso</li>
+                </ul>
+            </div>
+            <div>
+                <h4>Atendimento</h4>
+                <p>suporte@techmax.com</p>
+                <p>(11) 9999-9999</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 TechMax Store. Todos os direitos reservados.
+        </div>
     </footer>
 
 </body>
